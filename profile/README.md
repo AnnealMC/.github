@@ -1,3 +1,3 @@
 <p align="center">
-    <img src="./assets/annealmc-logo.svg" />
+    <img src="../assets/annealmc-logo.svg" />
 </p>
