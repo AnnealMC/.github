@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="609" height="164" viewBox="0 0 609 164" role="img" aria-labelledby="title desc">
+  <title id="title">AnnealMC</title>
+  <desc id="desc">An angular A formed from three separated metal segments, transitioning from heated copper to cooled steel, beside the AnnealMC wordmark.</desc>
+  <defs>
+    <linearGradient id="heat" x1="0" y1="0" x2="0.85" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#F6A34C"/>
+      <stop offset="0.55" stop-color="#D36C34"/>
+      <stop offset="1" stop-color="#A94229"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#A2ADBA"/>
+      <stop offset="1" stop-color="#526475"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .word { fill: #263442; }
+    .accent { fill: #B84F2D; }
+    @media (prefers-color-scheme: dark) {
+      .word { fill: #E6EDF3; }
+      .accent { fill: #F08A50; }
+    }
+  </style>
+  <g transform="translate(4 0)">
+    <path fill="url(#heat)" d="M18 138 75 26 94 26 80 55 38 138Z"/>
+    <path fill="url(#steel)" d="M100 26 157 138 130 138 87 54Z"/>
+    <path fill="#C66D42" d="M60 104H111L121 124H50Z"/>
+  </g>
+  <g>
+    <path class="word" transform="translate(184.000 116) scale(0.04199219 -0.04199219)" d="M9 0H341L449 325H1006L1110 0H1451L928 1490H532ZM532 571 583 725C631 877 677 1029 731 1214C784 1029 830 877 876 725L926 571Z"/>
+    <path class="word" transform="translate(243.451 116) scale(0.04199219 -0.04199219)" d="M399 587C399 751 484 824 606 824C729 824 800 749 800 607V0H1094V661C1094 928 949 1078 724 1078C572 1078 465 1010 394 890V1056H104V0H399Z"/>
+    <path class="word" transform="translate(291.899 116) scale(0.04199219 -0.04199219)" d="M399 587C399 751 484 824 606 824C729 824 800 749 800 607V0H1094V661C1094 928 949 1078 724 1078C572 1078 465 1010 394 890V1056H104V0H399Z"/>
+    <path class="word" transform="translate(340.348 116) scale(0.04199219 -0.04199219)" d="M586 -24C842 -24 1046 122 1085 332H816C789 250 710 197 595 197C440 197 350 298 345 454H1096V533C1096 855 887 1080 576 1080C273 1080 58 849 58 527C58 206 266 -24 586 -24ZM347 642C363 774 450 856 582 856C715 856 803 774 818 642Z"/>
+    <path class="word" transform="translate(386.739 116) scale(0.04199219 -0.04199219)" d="M427 -18C589 -18 680 46 736 149H740V0H1028V716C1028 942 862 1078 573 1078C283 1078 111 940 98 722H375C382 803 454 859 564 859C672 859 737 805 737 727V720C737 652 669 643 476 624C256 604 64 536 64 298C64 87 216 -18 427 -18ZM509 187C410 187 346 231 346 306C346 390 426 429 527 444C622 459 705 473 739 492V386C739 272 651 187 509 187Z"/>
+    <path class="word" transform="translate(432.374 116) scale(0.04199219 -0.04199219)" d="M399 1490H104V0H399Z"/>
+    <path class="accent" transform="translate(451.596 116) scale(0.04199219 -0.04199219)" d="M111 0H413V708C413 807 408 974 404 1132C455 965 505 800 536 708L791 0H1041L1293 708C1325 803 1377 979 1428 1153C1424 989 1418 812 1418 708V0H1719V1490H1270L1027 796C1000 708 953 551 917 423C881 551 834 708 806 796L560 1490H111Z"/>
+    <path class="accent" transform="translate(526.584 116) scale(0.04199219 -0.04199219)" d="M771 -24C1120 -24 1380 191 1427 523H1117C1079 348 951 248 775 248C521 248 373 441 373 744C373 1049 522 1242 775 1242C952 1242 1081 1141 1116 965H1427C1380 1298 1120 1514 771 1514C361 1514 63 1220 63 744C63 271 362 -24 771 -24Z"/>
+  </g>
+</svg>
